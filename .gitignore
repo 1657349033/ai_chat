@@ -1,0 +1,30 @@
+# 编辑器配置
+.idea/
+.vscode/
+*.iml
+
+# 日志
+logs/
+*.log
+
+# 前端依赖（超级重要）
+node_modules/
+
+# 项目无关目录
+skills_workspace/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 环境
+.env
+.venv/
+env/
+
+# 打包/构建目录
+dist/
+build/
+output/
